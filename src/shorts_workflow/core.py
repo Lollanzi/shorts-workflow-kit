@@ -63,7 +63,7 @@ def set_status(item_id: int, status: str, path: Path = DATA_FILE) -> dict[str, A
 
 
 def production_brief(item: dict[str, Any]) -> str:
-    return f\"\"\"# Production brief: {item['title']}
+    return f"""# Production brief: {item['title']}
 
 - **ID:** {item['id']}
 - **Status:** {item.get('status', 'idea')}
@@ -95,8 +95,7 @@ def production_brief(item: dict[str, Any]) -> str:
 - [ ] Export is vertical and correctly framed
 - [ ] Title, description, and caption are proofread
 - [ ] Final video has been reviewed before publishing
-\"\"\"
-
+"""
 
 def _normalise_key(key: str) -> str:
     return " ".join(key.strip().lower().replace("_", " ").split())
