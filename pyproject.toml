@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shorts-workflow-kit"
+version = "0.1.0"
+description = "A local-first workflow and analytics toolkit for short-form video creators."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "GlitchReality contributors" }]
+keywords = ["youtube-shorts", "creator-tools", "workflow", "video", "analytics"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Topic :: Multimedia :: Video",
+  "Topic :: Utilities"
+]
+
+[project.scripts]
+shorts-workflow = "shorts_workflow.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
